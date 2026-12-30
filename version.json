@@ -1,5 +1,7 @@
 {
-  "verzija": "1.1",
-  "novo": ["Ovde upiši prvu novinu", "Ovde upiši drugu novinu"],
-  "preuzmi": "https://github.com/KORISNIK/REPO/releases/latest"
+  "verzija": "1.0",
+  "novo": [
+    "Prva verzija aplikacije"
+  ],
+  "preuzmi": "https://github.com/igorsimic97/BMRP-forum-pravila/releases/latest"
 }
